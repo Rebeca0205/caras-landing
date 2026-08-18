@@ -18,8 +18,8 @@ const FeaturedSectionSpace = styled.section`
 `
 
 const IMGBenefits = styled.img`
-    width: 60%;
-    height: 60%
+    width: 50%;
+    height: 50%;
 `
 
 const Benefits = styled.p`

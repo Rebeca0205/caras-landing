@@ -10,6 +10,10 @@ const AppHeader = styled.header`
 const HeaderIMG = styled.img`
     margin: auto;
     width: 10%;
+
+    @media screen and (max-width: 450px) {
+        width: 30%;
+    }
 `
 
 const HeaderH1 = styled.h1`
@@ -20,6 +24,14 @@ const HeaderH2 = styled.h2`
     color: ${({ theme }) => theme.colors.white};
 `
 
+const HeadersSection = styled.section`
+    display: flex;
+    align-items: center;
+    @media screen and (max-width: 450px) {
+        flex-direction: column;
+    }
+`
+
 export{
-    AppHeader, HeaderIMG, HeaderH1, HeaderH2
+    AppHeader, HeaderIMG, HeaderH1, HeaderH2, HeadersSection
 }

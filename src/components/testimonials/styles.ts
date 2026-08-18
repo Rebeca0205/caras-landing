@@ -4,7 +4,8 @@ const FlexTestimonials = styled.div`
     display: flex;
     flex-direction: column;
     align-items: center;
-    margin-bottom: 2rem;
+    margin: 2rem;
+    text-align: center
 `
 
 const GridTestimonials = styled.section`
@@ -31,7 +32,7 @@ const IMGcontainer = styled.div`
     height: 150px;
     border-radius: 50%;
     overflow: hidden;
-    margin-top: 10px
+    margin-top: 30px;
 `
 
 const IMGpeople = styled.img`

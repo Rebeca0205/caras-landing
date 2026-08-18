@@ -91,7 +91,7 @@ const SuscriptionForm = () => {
                 onChange={(e) => handleInputChange(e)}
                 required/>
                   
-                <ButtonForm type="submit" aria-label='Enviar formulario de suscripcion' arial-haspopup="dialog">Enviar</ButtonForm>
+                <ButtonForm type="submit" aria-label='Enviar formulario de suscripcion' arial-haspopup="dialog">ENVIAR FORMULARIO</ButtonForm>
 
                 {message.visible && (
                     message.type === "success" ? (

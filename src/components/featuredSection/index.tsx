@@ -17,7 +17,7 @@ const FeaturedSection = () => {
                     <IMGBenefits src={spam} alt="Carta de Spam con un simbolo de prohibido"/> 
                 </article>
                 <article>
-                    <Benefits> <BenefitsBold>Ofertas y descuentos especiales: </BenefitsBold> Disfruta de promociones y beneficios solo para suscriptores.</Benefits>
+                    <Benefits> <BenefitsBold>Ofertas especiales: </BenefitsBold> Disfruta de promociones y beneficios solo para suscriptores.</Benefits>
                     <IMGBenefits src={ofertas} alt="Mano ofreciendo ofertas"/> 
                 </article>
             </FeaturedSectionSpace>

@@ -12,7 +12,7 @@ const Banner = styled.div`
     margin-bottom: 1rem;
 `
 const FormWithStyles = styled.form`
-    width: 40%;
+    width: 70%;
     margin: 0 auto;
 
     padding: 50px 10px;
@@ -38,7 +38,7 @@ const LabelForm = styled.label`
     font-family: ${({ theme }) => theme.fonts.labeltitles};
     box-sizing: border-box;
     margin-bottom: 2rem;
-    font-size: clamp(0.5rem, 3vw, 2rem);
+    font-size: clamp(1.5rem, 3vw, 2rem);
     color: ${({ theme }) => theme.colors.red}
 `
 
@@ -48,6 +48,8 @@ const InputForm = styled.input`
     margin-bottom: 1rem;
     width: 50%;
     padding: 5px 10px;
+    border: none;
+    border-radius: 10px;
 
     @media (prefers-color-scheme: dark){
         background-color: #000000;
@@ -58,17 +60,19 @@ const InputForm = styled.input`
 
 const ButtonForm = styled.button`
     border: none;
-    font-family: ${({ theme }) => theme.fonts.titles};
+    font-family: ${({ theme }) => theme.fonts.labeltitles};
     cursor: pointer;
     font-size: clamp(1rem, 3vw, 1.3rem);
     border-radius: 10px;
     padding: 10px 20px;
     margin-top: 10px;
 
-    @media (prefers-color-scheme: dark){
-        background-color: #000000;
-        transition: all .25s linear;
-        color: #ffffff;
+    background-color: #cf1313;
+    transition: transform 0.3s ease;
+    color: #ffffff;
+
+    &:hover{
+        transform: scale(1.1);
     }
 `
 
