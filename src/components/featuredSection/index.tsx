@@ -10,15 +10,15 @@ const FeaturedSection = () => {
             <FeaturedSectionSpace>
                 <article>
                     <Benefits> <BenefitsBold>Sé el primero en enterarte:</BenefitsBold> Recibe novedades, tendencias y noticias antes que los demás</Benefits>
-                    <IMGBenefits src={news} alt="Periodico con noticias"/>            
+                    <IMGBenefits src={news} alt="Periodico con noticias" loading="lazy"/>            
                 </article>
                 <article>
                     <Benefits> <BenefitsBold>Sin spam, solo valor:</BenefitsBold> Te enviamos contenido útil y relevante, nada de correos innecesarios.</Benefits>
-                    <IMGBenefits src={spam} alt="Carta de Spam con un simbolo de prohibido"/> 
+                    <IMGBenefits src={spam} alt="Carta de Spam con un simbolo de prohibido" loading="lazy"/> 
                 </article>
                 <article>
                     <Benefits> <BenefitsBold>Ofertas especiales: </BenefitsBold> Disfruta de promociones y beneficios solo para suscriptores.</Benefits>
-                    <IMGBenefits src={ofertas} alt="Mano ofreciendo ofertas"/> 
+                    <IMGBenefits src={ofertas} alt="Mano ofreciendo ofertas" loading="lazy"/> 
                 </article>
             </FeaturedSectionSpace>
         </FlexFeaturedSection>

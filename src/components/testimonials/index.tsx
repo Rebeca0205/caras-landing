@@ -10,7 +10,7 @@ const Testimonials = () => {
             <GridTestimonials>
                 <TestimonialsConatiner>
                     <IMGcontainer>
-                        <IMGpeople src={PrimerComentario} alt="Foto de perfil de Martín Díaz"/>
+                        <IMGpeople src={PrimerComentario} alt="Foto de perfil de Martín Díaz" loading="lazy"/>
                     </IMGcontainer>
                     <CommentalistsNames>Martín Díaz</CommentalistsNames>
                     <Comments>¡La mejor newsletter! Sin ruido, sin relleno, solo contenido realmente útil. 
@@ -19,7 +19,7 @@ const Testimonials = () => {
 
                 <TestimonialsConatiner>
                     <IMGcontainer>
-                        <IMGpeople src={SegundoComentario} alt="Foto de perfil de Camila Herrera"/>
+                        <IMGpeople src={SegundoComentario} alt="Foto de perfil de Camila Herrera" loading="lazy"/>
                     </IMGcontainer>
                     <CommentalistsNames>Camila Herrera</CommentalistsNames>
                     <Comments>No hay mejor manera de empezar la semana que con CARAS en mi bandeja de entrada. 
@@ -28,7 +28,7 @@ const Testimonials = () => {
                 
                 <TestimonialsConatiner>
                     <IMGcontainer>
-                        <IMGpeople src={TercerComentario} alt="Foto de perfil de Julia Rojas"/>
+                        <IMGpeople src={TercerComentario} alt="Foto de perfil de Julia Rojas" loading="lazy"/>
                     </IMGcontainer>
                     <CommentalistsNames>Julia Rojas</CommentalistsNames>
                     <Comments>Me suscribí sin muchas expectativas, pero ahora espero cada número con ansias. 

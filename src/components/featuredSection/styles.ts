@@ -4,7 +4,13 @@ const FlexFeaturedSection = styled.div`
     display: flex;
     flex-direction: column;
     align-items: center;
-    margin-bottom: 2rem
+    padding: 2rem;
+    background-color: #eaeaea;
+
+    @media (prefers-color-scheme: dark){
+        background-color: #161616;
+        transition: all .25s linear;
+    }
 `
 
 const FeaturedSectionSpace = styled.section`

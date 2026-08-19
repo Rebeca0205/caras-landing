@@ -9,7 +9,6 @@ const Banner = styled.div`
     background-size: cover;
     background-color: rgba(120, 120, 120, 0.5);
     background-blend-mode: multiply;
-    margin-bottom: 1rem;
 `
 const FormWithStyles = styled.form`
     width: 70%;
