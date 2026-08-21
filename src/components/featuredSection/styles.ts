@@ -5,7 +5,7 @@ const FlexFeaturedSection = styled.div`
     flex-direction: column;
     align-items: center;
     padding: 2rem;
-    background-color: #eaeaea;
+    background-color: #f4f4f4;
 
     @media (prefers-color-scheme: dark){
         background-color: #161616;

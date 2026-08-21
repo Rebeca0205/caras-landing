@@ -17,11 +17,19 @@ const HeaderIMG = styled.img`
 `
 
 const HeaderH1 = styled.h1`
-    color: ${({ theme }) => theme.colors.white};
+    color: #000;
+
+    @media (prefers-color-scheme: dark){
+        color: ${({ theme }) => theme.colors.white};
+    }
 `
 
 const HeaderH2 = styled.h2`
-    color: ${({ theme }) => theme.colors.white};
+    color: #000;
+
+    @media (prefers-color-scheme: dark){
+        color: ${({ theme }) => theme.colors.white};
+    }
 `
 
 const HeadersSection = styled.section`
