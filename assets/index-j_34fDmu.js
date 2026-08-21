@@ -97,9 +97,17 @@ Error generating stack: `+e.message+`
         width: 30%;
     }
 `,lr=j.h1`
-    color: ${({theme:e})=>e.colors.white};
+    color: #000;
+
+    @media (prefers-color-scheme: dark){
+        color: ${({theme:e})=>e.colors.white};
+    }
 `,ur=j.h2`
-    color: ${({theme:e})=>e.colors.white};
+    color: #000;
+
+    @media (prefers-color-scheme: dark){
+        color: ${({theme:e})=>e.colors.white};
+    }
 `,dr=j.section`
     display: flex;
     align-items: center;
@@ -111,7 +119,7 @@ Error generating stack: `+e.message+`
     flex-direction: column;
     align-items: center;
     padding: 2rem;
-    background-color: #eaeaea;
+    background-color: #f4f4f4;
 
     @media (prefers-color-scheme: dark){
         background-color: #161616;
