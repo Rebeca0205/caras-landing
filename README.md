@@ -11,9 +11,14 @@ El proyecto fue desarrollado para practicar gran parte de los conceptos aprendid
 
 ## ✨ Funcionalidades
 
-- Validación de formularios
+- Landing page para presentar un servicio de suscripción.
+- Formulario para el registro de nuevos suscriptores.
+- Validación de los datos ingresados en el formulario.
+- Presentación de los principales beneficios de la suscripción.
+- Sección de testimonios y comentarios de clientes.
+- Enlaces a redes sociales.
+- Uso de elementos HTML semánticos para mejorar la estructura y accesibilidad del sitio.
 - Diseño responsivo.
-- Manejo de estados.
 
 ## 🛠️ Tecnologías utilizadas
 
